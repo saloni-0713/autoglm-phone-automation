@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AutoGLM Phone Automation</title>
+  <style>
+    body { font-family: Arial; background:#f4f4f4; padding:40px; }
+    .box { background:white; padding:20px; max-width:500px; margin:auto; border-radius:8px; }
+    textarea { width:100%; height:80px; }
+    button { padding:10px 15px; margin-top:10px; }
+    #result { margin-top:15px; white-space:pre-wrap; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h2>AutoGLM Phone Automation</h2>
+    <textarea id="task" placeholder="Open Chrome and search weather in Delhi"></textarea>
+    <br>
+    <button onclick="sendTask()">Submit Task</button>
+    
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
